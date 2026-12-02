@@ -1,32 +1,32 @@
 {
-  "_about": "Scout's weekly report: what's hot inside services people already pay for. Real, dated, sourced picks only. At most one pick per service per week. Refresh weekly (checked 2026-11-25, Wednesday run).",
-  "week": "2026-11-23",
+  "_about": "Scout's weekly report: what's hot inside services people already pay for. Real, dated, sourced picks only. At most one pick per service per week. Refresh weekly (checked 2026-12-02, Wednesday run).",
+  "week": "2026-11-30",
   "items": [
     {
       "svc": "netflix",
-      "date": "2026-11-16",
-      "title": "\"The Body\" is now Netflix's #1 English show",
-      "text": "9.5 million views in the week of Nov 16, rising to the top in its second week. It's already in your Netflix plan.",
-      "src": "Netflix Top 10 (Tudum), week of Nov 16, 2026",
-      "url": "https://www.netflix.com/tudum/articles/top-10-november-16-2026",
+      "date": "2026-11-23",
+      "title": "\"The Trials of Karen Read\" is Netflix's new #1 English show",
+      "text": "This three-part true-crime docuseries debuted at #1 with 13 million views in the week of Nov 23. It's already in your Netflix plan.",
+      "src": "Netflix Top 10 (Tudum), week of Nov 23, 2026",
+      "url": "https://www.netflix.com/tudum/articles/top-10-november-23-2026",
       "cta": "Watch on Netflix"
     },
     {
       "svc": "spotify",
-      "date": "2026-11-19",
-      "title": "\"BbY WOW\" by KAROL G, Judeline and rusowsky is still #1 on Spotify worldwide",
-      "text": "About 32 million streams in the week of Nov 19, top of the Spotify Global weekly chart again. Free to play with your Spotify plan.",
-      "src": "Spotify Global weekly chart via Soundcharts, week of Nov 19, 2026",
+      "date": "2026-11-26",
+      "title": "\"Flower In A Hurricane\" by Justice, Tame Impala and SZA is #1 on Spotify worldwide",
+      "text": "The GTA VI song jumped 17 spots to the top of the Spotify Global weekly chart with about 34 million streams in the week of Nov 26. Free to play with your Spotify plan.",
+      "src": "Spotify Global weekly chart via Soundcharts and kworb, week of Nov 26, 2026",
       "url": "https://soundcharts.com/en/charts/spotify/global",
       "cta": "Open in Spotify"
     },
     {
       "svc": "disney_plus",
-      "date": "2026-11-27",
-      "title": "\"Mickey's Home Alone\" holiday special streams Friday",
-      "text": "Mickey's new holiday special comes to Disney+ on Friday, Nov 27, the day after its Disney Jr. debut. A fun pick for the kids this holiday weekend, included with Disney+.",
-      "src": "The Main Street Mouse, New on Disney+ Thanksgiving weekend 2026",
-      "url": "https://themainstreetmouse.com/2026/11/25/new-on-disney-plus-thanksgiving-weekend-2026/",
+      "date": "2026-12-04",
+      "title": "\"Diary of a Wimpy Kid Christmas: The Getaway\" streams Friday",
+      "text": "The new Wimpy Kid holiday movie arrives on Disney+ on Friday, Dec 4. An easy family movie night, included with Disney+.",
+      "src": "The Main Street Mouse, New on Disney+ this week: Dec 1-7, 2026",
+      "url": "https://themainstreetmouse.com/2026/11/30/new-on-disney-plus-this-week-december-1-7-2026/",
       "cta": "Open Disney+",
       "country": "US"
     }
