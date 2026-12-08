@@ -1,34 +1,33 @@
 {
-  "_about": "Scout's weekly report: what's hot inside services people already pay for. Real, dated, sourced picks only. At most one pick per service per week. Refresh weekly (checked 2026-12-02, Wednesday run).",
-  "week": "2026-11-30",
+  "_about": "Scout's weekly report: what's hot inside services people already pay for. Real, dated, sourced picks only. At most one pick per service per week. Refresh weekly (checked 2026-12-08, extra run requested by Cuong).",
+  "week": "2026-12-07",
   "items": [
     {
       "svc": "netflix",
       "date": "2026-11-23",
-      "title": "\"The Trials of Karen Read\" is Netflix's new #1 English show",
-      "text": "This three-part true-crime docuseries debuted at #1 with 13 million views in the week of Nov 23. It's already in your Netflix plan.",
+      "title": "Animated \"Steps\" is Netflix's #1 English movie",
+      "text": "This funny Cinderella story told by the stepsisters (Amanda Seyfried, Ali Wong, Stephanie Hsu, Bette Midler) jumped to #1 with 20.5 million views in its second week. A good movie night, already in your Netflix plan.",
       "src": "Netflix Top 10 (Tudum), week of Nov 23, 2026",
-      "url": "https://www.netflix.com/tudum/articles/top-10-november-23-2026",
+      "url": "https://www.netflix.com/tudum/top10",
       "cta": "Watch on Netflix"
     },
     {
       "svc": "spotify",
-      "date": "2026-11-26",
-      "title": "\"Flower In A Hurricane\" by Justice, Tame Impala and SZA is #1 on Spotify worldwide",
-      "text": "The GTA VI song jumped 17 spots to the top of the Spotify Global weekly chart with about 34 million streams in the week of Nov 26. Free to play with your Spotify plan.",
-      "src": "Spotify Global weekly chart via Soundcharts and kworb, week of Nov 26, 2026",
+      "date": "2026-12-03",
+      "title": "\"All I Want for Christmas Is You\" is back at #1 on Spotify worldwide",
+      "text": "Mariah Carey's holiday classic took the top of the Spotify Global weekly chart with about 38 million streams in the week of Dec 3, just ahead of Wham!'s \"Last Christmas\". Time for a holiday playlist, free with your Spotify plan.",
+      "src": "Spotify Global weekly chart via Soundcharts, week of Dec 3, 2026",
       "url": "https://soundcharts.com/en/charts/spotify/global",
       "cta": "Open in Spotify"
     },
     {
       "svc": "disney_plus",
-      "date": "2026-12-04",
-      "title": "\"Diary of a Wimpy Kid Christmas: The Getaway\" streams Friday",
-      "text": "The new Wimpy Kid holiday movie arrives on Disney+ on Friday, Dec 4. An easy family movie night, included with Disney+.",
-      "src": "The Main Street Mouse, New on Disney+ this week: Dec 1-7, 2026",
-      "url": "https://themainstreetmouse.com/2026/11/30/new-on-disney-plus-this-week-december-1-7-2026/",
-      "cta": "Open Disney+",
-      "country": "US"
+      "date": "2026-12-11",
+      "title": "\"Percy Jackson and the Olympians\" season 3 finale lands Friday",
+      "text": "The last two episodes of season 3 stream on Friday, Dec 11. A good weekend to binge the whole season, included with Disney+.",
+      "src": "Disney+, Percy Jackson and the Olympians Season 3 release schedule",
+      "url": "https://www.disneyplus.com/en-us/explore/articles/percy-jackson-season-3",
+      "cta": "Open Disney+"
     }
   ]
 }
